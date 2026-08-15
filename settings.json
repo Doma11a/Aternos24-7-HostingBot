@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "Min_Legacy.aternos.me",
+    "port": 62303,
     "version": "",
     "try-creative": false
   },
